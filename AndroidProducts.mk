@@ -10,5 +10,5 @@ PRODUCT_MAKEFILES := \
 
 COMMON_LUNCH_CHOICES := \
    twrp_a07-user \
-   twrp _a07-userdebug \
-   twrp _a07-eng
+   twrp_a07-userdebug \
+   twrp_a07-eng
